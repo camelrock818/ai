@@ -1,3 +1,6 @@
+---
+title: ""
+---
 部分期刊和会议论文<br>
 	Kaiqi Lin, Jianping Luo\*. SAGE-NAS: Synergizing LLM-Based Semantic Agent with Graph-Based Evaluator for Neural Architecture Search. In Forty-third International Conference on Machine Learning (ICML 2026). <br>
 	Lin, M., & Jianping Luo\*. Per-Architecture Training-Free Metric Optimization for Neural Architecture Search. In The Thirty-ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025).  <br>
