@@ -1,0 +1,5 @@
+remote_theme: pages-themes/minimal@v0.2.0
+title: Artificial Intelligence (Algorithms, Optimization, and Applications)
+description: 科研主页 & 论文列表
+plugins:
+- jekyll-remote-theme
