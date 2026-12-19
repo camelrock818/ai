@@ -1,0 +1,97 @@
+---
+---
+
+@import "jekyll-theme-minimal";
+
+/* 页面最大宽度：想更宽可改成 1400px，想占满浏览器可改成 none */
+:root {
+  --page-max-width: 1200px;
+}
+
+body {
+  padding: 40px 24px;
+}
+
+.wrapper {
+  width: auto;
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+}
+
+/* 标题区放到页面顶部，不再固定悬浮在左侧 */
+header {
+  width: auto;
+  float: none;
+  position: static;
+  margin: 0 0 28px;
+  padding: 0 0 18px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+header h1 {
+  margin: 0 0 10px;
+  line-height: 1.2;
+}
+
+header p {
+  margin: 0 0 8px;
+}
+
+header p.view {
+  margin-bottom: 0;
+}
+
+/* 论文列表独占整行 */
+section {
+  width: auto;
+  float: none;
+  margin: 0;
+  padding: 0 0 24px;
+  border: 0;
+}
+
+footer {
+  width: auto;
+  float: none;
+  position: static;
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid #e5e5e5;
+}
+
+/* 用真正的三角形作为论文列表符号，替代 Word 的 Wingdings 私有字符 */
+section ul {
+  margin: 0 0 20px;
+  padding-left: 0;
+  list-style: none;
+}
+
+section li {
+  position: relative;
+  margin: 0 0 12px;
+  padding-left: 1.6em;
+}
+
+section li::before {
+  content: "\25B6";
+  position: absolute;
+  top: 0.35em;
+  left: 0;
+  color: #267cb9;
+  font-size: 0.75em;
+  line-height: 1;
+}
+
+@media screen and (max-width: 720px) {
+  body {
+    padding: 24px 18px;
+  }
+
+  header {
+    margin-bottom: 20px;
+  }
+
+  header h1 {
+    font-size: 24px;
+  }
+}
