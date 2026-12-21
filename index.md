@@ -2,7 +2,7 @@
 title: "Artificial Intelligence (Algorithms, Optimization, and Applications)"
 ---
 部分期刊和会议论文
-
+- Yeming Yang, Qingling Zhu, Jianping Luo\*, etc.,Training-Free Multi-Objective Evolutionary Architecture Search for Adversarially Robust Networks. IEEE Transactions on Evolutionary Computation, Early Access.
 - Kaiqi Lin, Jianping Luo\*. SAGE-NAS: Synergizing LLM-Based Semantic Agent with Graph-Based Evaluator for Neural Architecture Search. In Forty-third International Conference on Machine Learning (ICML 2026).
 - Lin, M., & Jianping Luo\*. Per-Architecture Training-Free Metric Optimization for Neural Architecture Search. In The Thirty-ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025).
 - Yang, Y., Zhu, Q., Jianping Luo\*, Wong, K. C., Lin, Q., & Li, J. TRNAS: A Training-Free Robust Neural Architecture Search. In Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV 2025), 2336-2345.
